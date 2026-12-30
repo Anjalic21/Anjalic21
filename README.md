@@ -99,3 +99,183 @@
 
 ---
 
+## 🚀 Featured Projects
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🏛️ Pragati</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Hacknovate_7.0-Top_10-FFD700?style=for-the-badge" />
+</p>
+
+<p align="center">
+AI-powered rural governance platform featuring grievance management, automated escalation, fund tracking and citizen engagement.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/anjalivarshney8923/Pragati">
+<img src="https://img.shields.io/badge/View_Repository-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+<p align="center"><sub>Hackathon Team Project · Contributor</sub></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">💰 SmartSpend AI</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/AI_Powered-FinTech-22C55E?style=for-the-badge"/>
+</p>
+
+<p align="center">
+Intelligent personal finance platform with expense tracking, budgeting, OCR receipt scanning and AI-powered financial insights.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/React_Native-0891B2?style=flat-square&logo=react&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/Anjalic21/Smart-Spend-AI">
+<img src="https://img.shields.io/badge/View_Repository-16A34A?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🧠 CampusMind AI</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Generative_AI-RAG-8B5CF6?style=for-the-badge"/>
+</p>
+
+<p align="center">
+Offline AI-powered university assistant using retrieval-augmented generation, local embeddings and document-based question answering.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/FAISS-9333EA?style=flat-square"/>
+<img src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/Anjalic21/CampusMind-AI">
+<img src="https://img.shields.io/badge/View_Repository-9333EA?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🎗️ Breast Cancer Detection</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Research-Deep_Learning-EC4899?style=for-the-badge"/>
+</p>
+
+<p align="center">
+Multimodal deep learning research project combining mammograms and clinical metadata with explainable AI using Grad-CAM.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/ResNet50-DB2777?style=flat-square"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/Anjalic21/AI-Breast-Cancer-Detection">
+<img src="https://img.shields.io/badge/View_Repository-DB2777?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🔧 CampusFix</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Full_Stack-Campus_Management-EAB308?style=for-the-badge"/>
+</p>
+
+<p align="center">
+Campus facility issue reporting and resolution platform with role-based access, JWT authentication and automated testing.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/Anjalic21/CampusFix">
+<img src="https://img.shields.io/badge/View_Repository-CA8A04?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🎟️ Event Ticket Booking</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Full_Stack-Test_Driven-F97316?style=for-the-badge"/>
+</p>
+
+<p align="center">
+Full-stack event discovery and ticket booking application developed using test-driven development principles.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Full_Stack-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/TDD-16A34A?style=flat-square"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/Anjalic21/event-ticket-booking">
+<img src="https://img.shields.io/badge/View_Repository-EA580C?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<a href="https://github.com/Anjalic21?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_My_Repositories-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
