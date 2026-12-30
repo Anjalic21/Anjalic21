@@ -31,3 +31,43 @@
 <p align="center">
   <i>Code. Create. Innovate. Repeat.</i>
 </p>
+
+
+---
+
+## 🛠️ Languages & Technologies
+
+<div align="center">
+
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=java,python,js,ts&theme=dark" />
+
+### 🎨 Frontend Development
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&theme=dark" />
+
+### ⚙️ Backend Development
+
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express,flask&theme=dark" />
+
+### 🗄️ Databases
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase&theme=dark" />
+
+### 🤖 AI & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" />
+
+### 📱 Mobile App Development
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,react&theme=dark" />
+
+### 🔧 Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel,maven&theme=dark" />
+
+</div>
+
+---
+
