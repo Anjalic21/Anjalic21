@@ -305,3 +305,44 @@ Full-stack event discovery and ticket booking application developed using test-d
 
 ---
 
+## 🏆 Achievements & Certifications
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Hacknovate_7.0-Top_10_Team-FFD700?style=for-the-badge&logo=hackclub&logoColor=black"/>
+
+<p><b>Pragati — AI-Powered Rural Governance Platform</b></p>
+
+</div>
+
+### 🎓 Certifications
+
+| Platform | Certification |
+| :--- | :--- |
+| ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) | Prompt Design in Vertex AI |
+| ![Google Cloud](https://img.shields.io/badge/Google_Cloud-34A853?style=flat-square&logo=googlecloud&logoColor=white) | Responsible AI: Applying AI Principles |
+| ![Google Cloud](https://img.shields.io/badge/Google_Cloud-EA4335?style=flat-square&logo=googlecloud&logoColor=white) | Introduction to Responsible AI |
+| ![Google Cloud](https://img.shields.io/badge/Google_Cloud-FBBC05?style=flat-square&logo=googlecloud&logoColor=black) | Introduction to Large Language Models |
+| ![Infosys](https://img.shields.io/badge/Infosys_Springboard-007CC3?style=flat-square) | Java Developer Certification |
+| ![NITTTR](https://img.shields.io/badge/NITTTR_Chandigarh-8B5CF6?style=flat-square) | Data Science using Python |
+| ![React](https://img.shields.io/badge/Full_Stack-0891B2?style=flat-square&logo=react&logoColor=white) | Learning Full Stack React with Advanced Concepts |
+| ![Database](https://img.shields.io/badge/Database-16A34A?style=flat-square&logo=mongodb&logoColor=white) | Introduction to NoSQL Databases |
+
+---
+
+<div align="center">
+
+<h3>✨ Thanks for visiting my profile! ✨</h3>
+
+<p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1000&color=F472B6&center=true&vCenter=true&width=650&lines=Always+Learning.+Always+Building.;Code.+Create.+Innovate.;Let's+Build+Something+Amazing!" alt="Animated Footer"/>
+</p>
+
+<img src="https://img.shields.io/badge/Open_to-Collaboration-8B5CF6?style=for-the-badge"/>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,25:7928CA,50:0070F3,75:00C9A7,100:FFB800&height=120&section=footer"/>
+
+</div>
+
