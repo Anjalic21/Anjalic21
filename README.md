@@ -279,3 +279,29 @@ Full-stack event discovery and ticket booking application developed using test-d
 
 ---
 
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Anjalic21&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Stats"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anjalic21&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Most Used Languages"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Anjalic21&theme=radical&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Anjalic21&bg_color=141321&color=a9fef7&line=fe428e&point=f8d847&area=true&area_color=fe428e&hide_border=true&custom_title=Anjali%27s%20Contribution%20Graph" alt="Contribution Graph"/>
+
+</div>
+
+---
+
