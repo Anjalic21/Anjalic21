@@ -71,3 +71,31 @@
 
 ---
 
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/anjali-chauhan-946059295/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://my-portfolio-theta-flax-14.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://wellfound.com/u/anjali-chauhan-65">
+  <img src="https://img.shields.io/badge/Wellfound-EC4899?style=for-the-badge&logo=wellfound&logoColor=white" alt="Wellfound"/>
+</a>
+<a href="https://www.codechef.com/users/anjalic21">
+  <img src="https://img.shields.io/badge/CodeChef-A16207?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+</a>
+<a href="mailto:anjalichauhan2720@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
+
+<br/><br/>
+
+<i>Let's connect, collaborate and build something amazing!</i>
+
+</div>
+
+---
+
